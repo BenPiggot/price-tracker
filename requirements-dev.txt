@@ -1,1 +1,7 @@
-pytest==6.2.5
+pytest>=8
+-r requirements.txt
+-r src/requirements.txt
+pytest
+boto3
+moto[dynamodb,sqs,sns,s3]
+ruff

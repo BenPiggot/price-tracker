@@ -3,7 +3,7 @@ import os
 
 import aws_cdk as cdk
 
-from price_tracker.price_tracker_stack import PriceTrackerStack
+from infra.price_tracker_stack import PriceTrackerStack
 
 
 app = cdk.App()

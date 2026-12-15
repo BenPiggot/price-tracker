@@ -1,7 +1,7 @@
 import aws_cdk as core
 import aws_cdk.assertions as assertions
 
-from price_tracker.price_tracker_stack import PriceTrackerStack
+from infra.price_tracker_stack import PriceTrackerStack
 
 # example tests. To run these tests, uncomment this file along with the example
 # resource in price_tracker/price_tracker_stack.py
